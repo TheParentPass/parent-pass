@@ -19,7 +19,7 @@ const GOATCOUNTER = 'parentpass';
 const SLUGS = {
   home: '', roblox: 'roblox', brawl: 'brawl-stars', minecraft: 'minecraft', fortnite: 'fortnite',
   youtube: 'youtube', notyet: 'not-yet', ahead: 'get-ahead', findout: 'find-out', words: 'words',
-  help: 'help', about: 'about', feedback: 'feedback', thanks: 'thanks'
+  discord: 'discord', devices: 'devices', help: 'help', about: 'about', feedback: 'feedback', thanks: 'thanks'
 };
 const url = id => '/' + (SLUGS[id] ? SLUGS[id] + '/' : '');
 
